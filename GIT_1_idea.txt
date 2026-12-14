@@ -1,0 +1,3 @@
+Używam Gita, żeby zapisywać kolejne wersje prostego programu do liczenia wydatków.
+Zapisuję zmiany, gdy dodaję nową funkcję albo poprawiam błąd.
+Jeśli po zmianie program przestanie działać, mogę wrócić do wcześniejszej wersji.
