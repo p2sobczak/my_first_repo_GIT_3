@@ -1,0 +1,5 @@
+Dodano nowy plik drugi_plik.txt z treścią tekstową. Zapis /dev/null
+oznacza, że w poprzedniej wersji tego pliku jeszcze nie było.
+
+Do istniejącego, wcześniej pustego pliku nowy_plik.txt dopisano
+linię „hello world”. Znak + oznacza dodaną linię.
