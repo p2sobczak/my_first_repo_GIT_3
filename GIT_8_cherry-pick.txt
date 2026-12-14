@@ -1,0 +1,16 @@
+* 945530b GIT_8: różnice między commitami
+* 22ef148 GIT_8: historia na test
+* 648011f GIT_7: uzupełniono README na test
+* eef9ff1 GIT_7: zapisano stan gałęzi test
+* f5ae371 GIT_7: cofnięto nieudaną próbę ćwiczenia
+* 6bd62e5 GIT_7: zapisano graf historii
+* 5643fd5 GIT_7: rozwiązano konflikt scalania
+* 91a5150 GIT_7: uzupełniono README na main
+* eea1a91 GIT_6: zapisano historię i szczegóły commita
+* cb4c5f3 GIT_5: opisano wynik git diff
+* ec1256a Revert "GIT_4: przećwiczono usuwanie i przywracanie pliku"
+* 3b86580 GIT_4: dodano README
+* de34a2b GIT_4: przećwiczono usuwanie i przywracanie pliku
+* f4e2a63 GIT_4: przećwiczono usuwanie i przywracanie pliku
+* b24c7ca GIT_4: zapisano stan repozytorium
+* ca6d769 GIT_4: dodano pomysł i wersję Git
