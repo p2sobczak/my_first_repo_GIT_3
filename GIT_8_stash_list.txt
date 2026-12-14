@@ -1,0 +1,1 @@
+stash@{0}: On main: GIT_8: odłożono listę gałęzi i stan
