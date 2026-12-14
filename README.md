@@ -17,3 +17,5 @@ Tym wpisem chcemy spowodować konflikt.
 Test workflow Super-Linter.
 
 Test workflow Super-Linter.
+
+Test workflow Super-Linter.
