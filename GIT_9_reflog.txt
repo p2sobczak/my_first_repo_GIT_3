@@ -1,0 +1,52 @@
+fdc4d69 HEAD@{0}: commit: GIT_9: historia po resecie
+8e078fc HEAD@{1}: reset: moving to HEAD~1
+59e4df4 HEAD@{2}: commit: GIT_9: historia przed resetem
+8e078fc HEAD@{3}: commit: GIT_8: historia po cherry-pick
+58752f2 HEAD@{4}: cherry-pick: GIT_8: plik do cherry-pick
+00cc74a HEAD@{5}: checkout: moving from test to main
+6cfa6aa HEAD@{6}: commit: GIT_8: plik do cherry-pick
+945530b HEAD@{7}: checkout: moving from main to test
+00cc74a HEAD@{8}: commit: GIT_8: historia po squash
+a9e330e HEAD@{9}: reset: moving to a9e330e
+050771f HEAD@{10}: rebase (finish): returning to refs/heads/main
+050771f HEAD@{11}: rebase (squash): GIT_8: przywrócone zmiany ze stash
+f74142c HEAD@{12}: rebase (start): checkout HEAD~2
+a9e330e HEAD@{13}: rebase (finish): returning to refs/heads/main
+a9e330e HEAD@{14}: rebase (squash): GIT_8: stan repozytorium
+6b5bcb5 HEAD@{15}: rebase (start): checkout HEAD~2
+cc861c4 HEAD@{16}: rebase (finish): returning to refs/heads/main
+cc861c4 HEAD@{17}: rebase (start): checkout HEAD~2
+cc861c4 HEAD@{18}: commit: GIT_8: uzupełnienie
+6b5bcb5 HEAD@{19}: commit: GIT_8: stan repozytorium
+f74142c HEAD@{20}: commit: GIT_8: przywrócone zmiany ze stash
+ecace54 HEAD@{21}: reset: moving to HEAD
+ecace54 HEAD@{22}: merge test: Merge made by the 'ort' strategy.
+7684ceb HEAD@{23}: checkout: moving from test to main
+945530b HEAD@{24}: commit: GIT_8: różnice między commitami
+22ef148 HEAD@{25}: commit: GIT_8: historia na test
+648011f HEAD@{26}: checkout: moving from main to test
+7684ceb HEAD@{27}: commit: GIT_8: lista stash
+9352480 HEAD@{28}: reset: moving to HEAD
+9352480 HEAD@{29}: checkout: moving from main to main
+9352480 HEAD@{30}: commit: GIT_7: zapisano graf po rzeczywistym scaleniu
+55fd708 HEAD@{31}: commit (merge): GIT_7: rozwiązano konflikt i scalono test
+aede453 HEAD@{32}: checkout: moving from test to main
+648011f HEAD@{33}: commit: GIT_7: uzupełniono README na test
+eef9ff1 HEAD@{34}: checkout: moving from main to test
+aede453 HEAD@{35}: commit: GIT_7: uzupełniono README na main
+f5ae371 HEAD@{36}: checkout: moving from test to main
+eef9ff1 HEAD@{37}: commit: GIT_7: zapisano stan gałęzi test
+f5ae371 HEAD@{38}: checkout: moving from main to test
+f5ae371 HEAD@{39}: commit: GIT_7: cofnięto nieudaną próbę ćwiczenia
+6bd62e5 HEAD@{40}: commit: GIT_7: zapisano graf historii
+5643fd5 HEAD@{41}: commit: GIT_7: rozwiązano konflikt scalania
+91a5150 HEAD@{42}: commit: GIT_7: uzupełniono README na main
+eea1a91 HEAD@{43}: checkout: moving from main to main
+eea1a91 HEAD@{44}: commit: GIT_6: zapisano historię i szczegóły commita
+cb4c5f3 HEAD@{45}: commit: GIT_5: opisano wynik git diff
+ec1256a HEAD@{46}: revert: Revert "GIT_4: przećwiczono usuwanie i przywracanie pliku"
+3b86580 HEAD@{47}: commit: GIT_4: dodano README
+de34a2b HEAD@{48}: commit: GIT_4: przećwiczono usuwanie i przywracanie pliku
+f4e2a63 HEAD@{49}: commit: GIT_4: przećwiczono usuwanie i przywracanie pliku
+b24c7ca HEAD@{50}: commit: GIT_4: zapisano stan repozytorium
+ca6d769 HEAD@{51}: commit (initial): GIT_4: dodano pomysł i wersję Git
