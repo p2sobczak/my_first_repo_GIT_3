@@ -1,0 +1,17 @@
+commit cb4c5f3869caf19be9a5fe702e938be8ab772377
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:28:46 2026 +0100
+
+    GIT_5: opisano wynik git diff
+
+diff --git a/GIT_5_diff.txt b/GIT_5_diff.txt
+new file mode 100644
+index 0000000..7feadf0
+--- /dev/null
++++ b/GIT_5_diff.txt
+@@ -0,0 +1,5 @@
++Dodano nowy plik drugi_plik.txt z treścią tekstową. Zapis /dev/null
++oznacza, że w poprzedniej wersji tego pliku jeszcze nie było.
++
++Do istniejącego, wcześniej pustego pliku nowy_plik.txt dopisano
++linię „hello world”. Znak + oznacza dodaną linię.
