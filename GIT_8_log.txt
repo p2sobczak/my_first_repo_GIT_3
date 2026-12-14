@@ -1,0 +1,85 @@
+commit 648011faaacd0167b95921604a249e9af55ef156
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:32:52 2026 +0100
+
+    GIT_7: uzupełniono README na test
+
+commit eef9ff19b2d0a8aa7fd7ab8fcd3c842017164560
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:32:46 2026 +0100
+
+    GIT_7: zapisano stan gałęzi test
+
+commit f5ae371e4f50d9a6d4b0197a0e1f5d5bfd5fc7b3
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:32:36 2026 +0100
+
+    GIT_7: cofnięto nieudaną próbę ćwiczenia
+
+commit 6bd62e5e223dae24ec1844bd8f5131c152a6153f
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:30:17 2026 +0100
+
+    GIT_7: zapisano graf historii
+
+commit 5643fd56234a15d3db4d2fe77a264b22c2c569d2
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:30:17 2026 +0100
+
+    GIT_7: rozwiązano konflikt scalania
+
+commit 91a51503f023832e6c3691d5b8397319fd8c120b
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:30:11 2026 +0100
+
+    GIT_7: uzupełniono README na main
+
+commit eea1a91efe77169f3ed2e035f7af1ec00303fcb3
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:28:54 2026 +0100
+
+    GIT_6: zapisano historię i szczegóły commita
+
+commit cb4c5f3869caf19be9a5fe702e938be8ab772377
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:28:46 2026 +0100
+
+    GIT_5: opisano wynik git diff
+
+commit ec1256ab259086440df6110ab504fce37f7c6f63
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:28:16 2026 +0100
+
+    Revert "GIT_4: przećwiczono usuwanie i przywracanie pliku"
+    
+    This reverts commit de34a2b66a38dc76e15aa8ea381ec0bd11df3e89.
+
+commit 3b865808cbb314f5045f5247a395c53728b18570
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:27:04 2026 +0100
+
+    GIT_4: dodano README
+
+commit de34a2b66a38dc76e15aa8ea381ec0bd11df3e89
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:26:44 2026 +0100
+
+    GIT_4: przećwiczono usuwanie i przywracanie pliku
+
+commit f4e2a63c2b39b8201fea5dd5af95b584fc3e6409
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:26:35 2026 +0100
+
+    GIT_4: przećwiczono usuwanie i przywracanie pliku
+
+commit b24c7ca663f933fc5dd2096d6d677a2c121c4f0b
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:26:16 2026 +0100
+
+    GIT_4: zapisano stan repozytorium
+
+commit ca6d76947e11fc3b6e1d0c8ec4b40b7d17cd93ab
+Author: Piotr Sobczak <pd5718@pjwstk.edu.pl>
+Date:   Mon Dec 14 02:26:04 2026 +0100
+
+    GIT_4: dodano pomysł i wersję Git
