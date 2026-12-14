@@ -1,8 +1,15 @@
-System kontroli wersji
+# System kontroli wersji
 
 Repozytorium ćwiczeń: my_first_repo_GIT_3
-Autor: Piotr Sobczak
-Numer słuchacza: PD5718
+
+**Piotr Sobczak**
+
+*PD5718*
+
+- 13.12.2026
+- 10:10
+
+`git init`
 
 Praca z gałęziami i rozwiązywanie konfliktów.
 Tym wpisem chcemy spowodować konflikt.
