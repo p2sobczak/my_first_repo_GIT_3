@@ -7,8 +7,5 @@ Zmiany nie przygotowane do złożenia:
   (użyj „git add <plik>...”, żeby zmienić, co zostanie złożone)
   (użyj „git restore <plik>...”, aby odrzucić zmiany w katalogu roboczym)
 	zmieniono:       GIT_4_status2.txt
-
-Nieśledzone pliki:
-  (użyj „git add <plik>...”, żeby uwzględnić, co zostanie złożone)
-	GIT_4_status3.txt
+	zmieniono:       GIT_4_status3.txt
 
