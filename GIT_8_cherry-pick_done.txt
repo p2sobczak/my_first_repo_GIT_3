@@ -1,0 +1,28 @@
+* 58752f2 GIT_8: plik do cherry-pick
+* 00cc74a GIT_8: historia po squash
+* a9e330e GIT_8: stan repozytorium
+* f74142c GIT_8: przywrócone zmiany ze stash
+*   ecace54 Merge branch 'test'
+|\  
+| * 945530b GIT_8: różnice między commitami
+| * 22ef148 GIT_8: historia na test
+* | 7684ceb GIT_8: lista stash
+* | 9352480 GIT_7: zapisano graf po rzeczywistym scaleniu
+* | 55fd708 GIT_7: rozwiązano konflikt i scalono test
+|\| 
+| * 648011f GIT_7: uzupełniono README na test
+| * eef9ff1 GIT_7: zapisano stan gałęzi test
+* | aede453 GIT_7: uzupełniono README na main
+|/  
+* f5ae371 GIT_7: cofnięto nieudaną próbę ćwiczenia
+* 6bd62e5 GIT_7: zapisano graf historii
+* 5643fd5 GIT_7: rozwiązano konflikt scalania
+* 91a5150 GIT_7: uzupełniono README na main
+* eea1a91 GIT_6: zapisano historię i szczegóły commita
+* cb4c5f3 GIT_5: opisano wynik git diff
+* ec1256a Revert "GIT_4: przećwiczono usuwanie i przywracanie pliku"
+* 3b86580 GIT_4: dodano README
+* de34a2b GIT_4: przećwiczono usuwanie i przywracanie pliku
+* f4e2a63 GIT_4: przećwiczono usuwanie i przywracanie pliku
+* b24c7ca GIT_4: zapisano stan repozytorium
+* ca6d769 GIT_4: dodano pomysł i wersję Git
