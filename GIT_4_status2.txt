@@ -5,3 +5,4 @@ Nieśledzone pliki:
 	GIT_4_status2.txt
 
 nie dodano nic do złożenia, ale są nieśledzone pliki (użyj „git add”, aby śledzić)
+Hello world
