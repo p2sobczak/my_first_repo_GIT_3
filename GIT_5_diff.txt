@@ -1,5 +1,10 @@
-Dodano nowy plik drugi_plik.txt z treścią tekstową. Zapis /dev/null
-oznacza, że w poprzedniej wersji tego pliku jeszcze nie było.
+Interpretacja wyniku git diff z podręcznika (plik nowy_plik.txt):
 
-Do istniejącego, wcześniej pustego pliku nowy_plik.txt dopisano
-linię „hello world”. Znak + oznacza dodaną linię.
+--- a/nowy_plik.txt to wersja z ostatniego commita, +++ b/nowy_plik.txt to wersja w katalogu roboczym.
+@@ -1 +1,3 @@ oznacza, że w starej wersji zmiana dotyczy 1 linii od linii 1,
+a w nowej wersji 3 linii od linii 1.
+
+Linia "hello world" (bez znaku) się nie zmieniła.
+Na końcu pliku dodano dwie linie (znak +): "hello world again" i "Have a nice day".
+Żadna linia nie została usunięta.
+drugi_plik.txt jest nieśledzony, więc git diff go nie pokazuje.
