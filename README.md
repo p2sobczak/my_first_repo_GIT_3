@@ -5,3 +5,4 @@ Autor: Piotr Sobczak
 Numer słuchacza: PD5718
 
 Praca z gałęziami i rozwiązywanie konfliktów.
+Tym wpisem chcemy spowodować konflikt.
